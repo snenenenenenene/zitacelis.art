@@ -6,7 +6,7 @@ const stripe = new Stripe(process.env.STRIPE_SECRET_KEY!, {
 import { formatCart } from "@/app/utils/cart-formatter";
 import { NextResponse } from "next/server";
 import PocketBase from "pocketbase";
-export const pb = new PocketBase(
+const pb = new PocketBase(
   process.env.NEXT_PUBLIC_POCKET_BASE_URL
 ).autoCancellation(false);
 
